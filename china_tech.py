@@ -17,7 +17,7 @@ from sklearn.impute import SimpleImputer
 
 # setting up streamlit dashboard and loading the data and the model 
 
-st.set_page_config(layout='wide',page_title='Power Plants')
+st.set_page_config(layout='wide',page_title='china cleantech')
 st.title('China Cleantech Exports - Energy Ember')
 
 df=pd.read_csv('china_exports_cleaned.csv')
